@@ -1,0 +1,65 @@
+:root {
+    --blue-light: #dbeafe;
+    --blue-lighter: #e0e7ff;
+    --blue-muted: #34495e;
+    --blue-dark: #2c3e50;
+
+    --gray-light: #f0f3f4;
+    --gray-muted: #e2e8f0;
+    --gray-medium: #7f8c8d;
+    --gray-dark: #475569;
+
+    --pink-lightest: #fdf2f8;
+    --pink-hover-bg: #fff1f5;
+    --pink-border: #fbcfe8;
+    --pink-shadow-1: rgba(236, 72, 153, 0.2);
+    --pink-shadow-2: rgba(244, 114, 182, 0.12);
+    --pink-rosy: #f9d5e5;
+    --pink-bright: #fbcce7;
+
+    --shadow-light: rgba(44, 62, 80, 0.05);
+    --shadow-medium: rgba(127, 140, 141, 0.08);
+    --shadow-strong: rgba(127, 140, 141, 0.25);
+
+    --indigo: #6366f1;
+    --indigo-light: #8b5cf6;
+    --pink: #f472b6;
+    --pink-light: #f9a8d4;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, var(--blue-light), var(--blue-lighter), var(--pink-rosy), var(--pink-bright), var(--pink-lightest));
+    color: var(--blue-dark);
+}
+
+.page-wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+.main-section {
+    margin-left: 260px; /* sidebar width */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+}
+
+.content-center {
+    flex: 1;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 12px var(--shadow-light);
+    overflow-y: auto;
+}
+

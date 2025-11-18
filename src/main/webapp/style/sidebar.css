@@ -1,0 +1,103 @@
+/* Sidebar container */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: linear-gradient(
+            to bottom,
+            var(--blue-light) 0%,
+            var(--blue-lighter) 40%,
+            var(--pink-rosy) 70%,
+            var(--pink-lightest) 100%
+    );
+    padding: 24px 16px 40px 16px;
+    box-shadow: 2px 0 12px var(--shadow-light);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo img {
+    width: 60px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+    padding-top: 30px; /* Push down a bit */
+}
+
+.nav-links li {
+    margin-bottom: 16px;
+}
+
+.nav-links li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    background: white;
+    color: var(--blue-dark);
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 16px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    border: 1.5px solid transparent;
+}
+
+.nav-links li a:hover {
+    background: var(--pink-hover-bg);
+    color: var(--blue-muted);
+    box-shadow: 0 6px 15px var(--pink-shadow-1);
+    border-color: var(--pink-border);
+}
+
+/* Sidebar actions container (Create Quiz & Log Out) */
+.sidebar-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.sidebar-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 24px;
+    border: none;
+    cursor: pointer;
+    gap: 8px;
+    transition: opacity 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: white;
+    box-sizing: border-box;
+}
+
+.sidebar-button.create {
+    background: linear-gradient(to right, var(--indigo), var(--indigo-light));
+}
+
+.sidebar-button.logout {
+    background: linear-gradient(to right, var(--pink), var(--pink-light));
+}
+
+.sidebar-button:hover {
+    opacity: 0.95;
+    box-shadow: 0 6px 16px var(--pink-shadow-1);
+}

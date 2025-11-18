@@ -1,0 +1,184 @@
+:root {
+    --blue-light: #dbeafe;
+    --blue-lighter: #e0e7ff;
+    --blue-muted: #34495e;
+    --blue-dark: #2c3e50;
+
+    --indigo-new: #3f51b5;
+    --gray-light: #f0f3f4;
+    --gray-muted: #e2e8f0;
+    --gray-medium: #7f8c8d;
+    --gray-dark: #475569;
+
+    --pink-lightest: #fdf2f8;
+    --pink-hover-bg: #fff1f5;
+    --pink-border: #fbcfe8;
+    --pink-shadow-1: rgba(236, 72, 153, 0.2);
+    --pink-shadow-2: rgba(244, 114, 182, 0.12);
+}
+
+/* Container for all cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+/* Base card style */
+.card {
+    background: white;
+    border: 1.5px solid var(--gray-muted);
+    border-radius: 16px;
+    box-shadow: 0 6px 16px var(--pink-shadow-2);
+    width: 240px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    background: var(--pink-hover-bg);
+    border-color: var(--pink-border);
+    box-shadow:
+            0 12px 24px var(--pink-shadow-1),
+            0 6px 18px var(--pink-shadow-2);
+}
+
+.card-icon {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+/* Achievement cards - light pink background with indigo text */
+.achievement-card {
+    background-color: var(--pink-lightest);
+    border-color: var(--pink-border);
+    box-shadow: 0 6px 16px rgba(244, 114, 182, 0.3);
+    color: var(--indigo-new);
+}
+
+.achievement-card:hover {
+    background-color: var(--pink-hover-bg);
+    box-shadow:
+            0 12px 24px rgba(244, 114, 182, 0.5),
+            0 6px 18px rgba(236, 72, 153, 0.3);
+}
+
+/* Username in indigo-new */
+.achievement-card .card-username {
+    color: var(--indigo-new);
+}
+
+/* Title and description in blue-muted */
+.achievement-card .card-title,
+.achievement-card .card-desc {
+    color: var(--blue-muted);
+}
+
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.card-username {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card-desc {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Announcement cards - pink background with white text */
+.announcement-card {
+    background-color: #f472b6; /* medium pink */
+    color: white;
+    border: none;
+    box-shadow: 0 6px 16px rgba(244, 114, 182, 0.6);
+    border-radius: 16px;
+    width: 240px;
+    padding: 20px;
+    text-align: center;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.announcement-card:hover {
+    background-color: #ec4899; /* darker pink */
+    box-shadow:
+            0 12px 24px rgba(236, 72, 153, 0.7),
+            0 6px 18px rgba(244, 114, 182, 0.4);
+}
+
+.announcement-card h3,
+.announcement-card p {
+    color: white;
+}
+
+/* Announcement date in indigo-new */
+.announcement-card .announcement-date {
+    color: var(--blue-dark);
+    font-size: 0.9em;
+    opacity: 0.8;
+    margin-top: 8px;
+}
+
+/* Username inside announcement cards */
+.announcement-card .announcement-user {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: -8px;
+    margin-bottom: 12px;
+    color: var(--gray-light);
+    opacity: 0.95;
+}
+
+.announcement-card .announcement-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* Achievements card overrides */
+.achievement-card .card-username {
+    color: var(--indigo-new);
+}
+
+.achievement-card .card-title,
+.achievement-card .card-desc {
+    color: var(--blue-muted);
+}
+
+/* Center the Friends' Achievements main title */
+.content-center h2 {
+    text-align: center;
+    color: var(--blue-muted);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--pink);
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header .subheading {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--indigo-new);
+}

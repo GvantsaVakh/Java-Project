@@ -1,0 +1,104 @@
+:root {
+    --blue-dark: #2c3e50;
+    --indigo: #6366f1;
+    --indigo-light: #8b5cf6;
+    --pink-lightest: #fdf2f8;
+    --pink-shadow-1: rgba(236, 72, 153, 0.2);
+    --pink-shadow-2: rgba(244, 114, 182, 0.12);
+    --shadow-light: rgba(44, 62, 80, 0.05);
+    --gray-muted: #e2e8f0;
+}
+
+.chat-box {
+    width: 300px;
+    height: 360px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 12px 24px var(--pink-shadow-1),
+    0 6px 18px var(--pink-shadow-2);
+    position: absolute;
+    top: calc(100% - 360px);
+    right: 0;
+    margin-right: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1100;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--blue-dark);
+}
+
+.chat-header {
+    background: var(--indigo);
+    color: white;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.chat-header button {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background: var(--gray-light);
+    font-size: 14px;
+}
+
+.chat-input {
+    display: flex;
+    border-top: 1px solid var(--gray-muted);
+    background: white;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.chat-input button {
+    padding: 8px 12px;
+    background: var(--indigo);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.message {
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 16px;
+    max-width: 80%;
+    word-wrap: break-word;
+    display: inline-block;
+    clear: both;
+}
+
+.message.mine {
+    background-color: var(--indigo-light);
+    color: white;
+    float: right;
+    text-align: right;
+}
+
+.message.theirs {
+    background-color: var(--pink-light);
+    color: var(--blue-dark);
+    float: left;
+    text-align: left;
+}
+

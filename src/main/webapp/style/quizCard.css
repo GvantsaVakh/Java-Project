@@ -1,0 +1,125 @@
+:root {
+    --blue-light: #dbeafe;
+    --blue-lighter: #e0e7ff;
+    --blue-muted: #34495e;
+    --blue-dark: #2c3e50;
+
+    --indigo-new: #3f51b5;
+    --gray-light: #f0f3f4;
+    --gray-muted: #e2e8f0;
+    --gray-medium: #7f8c8d;
+    --gray-dark: #475569;
+
+    --pink-lightest: #fdf2f8;
+    --pink-hover-bg: #fff1f5;
+    --pink-border: #fbcfe8;
+    --pink-shadow-1: rgba(236, 72, 153, 0.2);
+    --pink-shadow-2: rgba(244, 114, 182, 0.12);
+}
+
+/* Quiz Cards Container */
+.quizzes-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Quiz Card */
+.quiz-card {
+    background-color: var(--blue-light);
+    border: 1.5px solid var(--gray-muted);
+    border-radius: 16px;
+    box-shadow: 0 6px 16px var(--pink-shadow-2);
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quiz-card:hover {
+    background: var(--pink-hover-bg);
+    border-color: var(--pink-border);
+    box-shadow:
+            0 12px 24px var(--pink-shadow-1),
+            0 6px 18px var(--pink-shadow-2);
+    transform: scale(1.05);
+}
+
+.quiz-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--indigo-new);
+    margin-bottom: 16px;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 0;
+    margin: 6px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+
+/* Start & View Buttons */
+.start-btn {
+    background-color: var(--indigo-new);
+    color: white;
+}
+
+.start-btn:hover {
+    background-color: #303f9f;
+}
+
+/* Share Button */
+.share-btn {
+    background-color: var(--pink-border);
+    color: var(--blue-dark);
+}
+
+.share-btn:hover {
+    background-color: var(--pink-hover-bg);
+}
+
+/* Friends list inside card */
+.friends-list {
+    margin-top: 12px;
+    border-top: 1px solid var(--gray-muted);
+    padding-top: 10px;
+    max-height: 150px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+.friends-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.friends-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.send-challenge-btn {
+    background-color: var(--pink-border);
+    color: var(--blue-dark);
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.send-challenge-btn:hover {
+    background-color: var(--pink-hover-bg);
+}

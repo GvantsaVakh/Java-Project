@@ -1,0 +1,75 @@
+/* Friend Dropdown */
+#friend-dropdown {
+    display: none;
+    position: absolute;
+    top: 94px;
+    right: 20px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    z-index: 999;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+
+.friend-request {
+    padding: 8px 10px;
+    background-color: #f5f8fa;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.friend-request:hover {
+    background-color: #e8f0fe;
+}
+
+.request-text {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+    text-align: left;
+    font-family: sans-serif;
+}
+
+/* Button Group Layout */
+.friend-request form {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Accept and Reject Buttons */
+.accept-btn, .reject-btn {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+}
+
+.accept-btn {
+    background-color: #28a745;
+}
+
+.accept-btn:hover {
+    background-color: #218838;
+}
+zz
+.reject-btn {
+    background-color: #dc3545;
+}
+
+.reject-btn:hover {
+    background-color: #c82333;
+}
+
+/* No Requests Text */
+.no-requests {
+    font-size: 14px;
+    color: #999;
+    text-align: center;
+}
